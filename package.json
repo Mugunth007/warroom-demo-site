@@ -1,0 +1,9 @@
+{
+  "name": "warroom-demo-site",
+  "version": "1.0.0",
+  "description": "Live Vercel & Node target web service for WarRoom Twin outage recovery testing.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/health.test.js"
+  }
+}
